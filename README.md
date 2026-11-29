@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/0076-minimum-window-substring) |
