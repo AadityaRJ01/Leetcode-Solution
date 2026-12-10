@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1925-count-square-sum-triples](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/1925-count-square-sum-triples) |
 | [2235-add-two-integers](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/2409-count-days-spent-together) |
+| [2413-smallest-even-multiple](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/2469-convert-the-temperature) |
 | [2485-find-the-pivot-integer](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -1126,6 +1127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/2413-smallest-even-multiple) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/AadityaRJ01/Leetcode-Solution/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Data Stream
 |  |
